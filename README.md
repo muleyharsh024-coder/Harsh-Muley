@@ -22,7 +22,7 @@ I'm a **1st-Year CS Student**, aspiring **Full-Stack Developer**, and **Data Ana
 ![Harsh's GitHub Stats](https://vercel.app)
 ![Top Languages](https://vercel.app)
 
----
+--- 
 
 ### 📫 Connect with Me
 - **inkedIn:www.linkedin.com/in/harshmuley
